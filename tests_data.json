@@ -1,0 +1,103 @@
+[
+  {
+    "model": "publisher",
+    "pk": 1,
+    "fields": {
+      "name": "Питер"
+    }
+  },
+  {
+    "model": "publisher",
+    "pk": 2,
+    "fields": {
+      "name": "Эксмо"
+    }
+  },
+  {
+    "model": "book",
+    "pk": 1,
+    "fields": {
+      "title": "Python 101",
+      "id_publisher": 1
+    }
+  },
+  {
+    "model": "book",
+    "pk": 2,
+    "fields": {
+      "title": "SQL за 24 часа",
+      "id_publisher": 2
+    }
+  },
+  {
+    "model": "shop",
+    "pk": 1,
+    "fields": {
+      "name": "Буквоед"
+    }
+  },
+  {
+    "model": "shop",
+    "pk": 2,
+    "fields": {
+      "name": "Читай-город"
+    }
+  },
+  {
+    "model": "stock",
+    "pk": 1,
+    "fields": {
+      "id_book": 1,
+      "id_shop": 1,
+      "count": 12
+    }
+  },
+  {
+    "model": "stock",
+    "pk": 2,
+    "fields": {
+      "id_book": 1,
+      "id_shop": 2,
+      "count": 6
+    }
+  },
+  {
+    "model": "stock",
+    "pk": 3,
+    "fields": {
+      "id_book": 2,
+      "id_shop": 2,
+      "count": 3
+    }
+  },
+  {
+    "model": "sale",
+    "pk": 1,
+    "fields": {
+      "price": "990.00",
+      "date_sale": "2025-10-01T12:00:00",
+      "id_stock": 1,
+      "count": 1
+    }
+  },
+  {
+    "model": "sale",
+    "pk": 2,
+    "fields": {
+      "price": "950.00",
+      "date_sale": "2025-10-03T12:00:00",
+      "id_stock": 2,
+      "count": 2
+    }
+  },
+  {
+    "model": "sale",
+    "pk": 3,
+    "fields": {
+      "price": "500.00",
+      "date_sale": "2025-10-04T12:00:00",
+      "id_stock": 3,
+      "count": 1
+    }
+  }
+]
